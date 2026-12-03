@@ -1,4 +1,5 @@
 name: JavaScript Testing
+
 on:
   push:
     branches:
@@ -8,6 +9,7 @@ on:
 jobs:
   test_js:
     name: JavaScript
-    uses: theforeman/actions/.github/workflows/foreman_plugin_js.yml@v0
+    uses: theforeman/actions/.github/workflows/foreman_plugin_js.yml@v1
     with:
       plugin: foreman_webhooks
+      foreman_version: refs/pull/11422/head
